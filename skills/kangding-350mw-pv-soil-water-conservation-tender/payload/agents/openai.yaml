@@ -1,0 +1,13 @@
+display_name: 康定350MW光伏项目水土保持报告招标助手
+display_name_en: Kangding 350MW PV Soil and Water Conservation Tender Assistant
+short_description: 查询四川康定光伏项目水土保持报告及环保技术服务招标信息
+description: 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据，支持光伏项目水土保持报告、方案编制、监测验收等服务检索、项目归并、预算金额整理和原文核验。
+default_prompt: 使用 $kangding-350mw-pv-soil-water-conservation-tender 查询四川康定2号地块350MW光伏项目水土保持报告及相关服务招标信息，按项目、服务内容、预算/金额、关键日期、资格要求和原文链接输出结果。
+examples_zh:
+  - 查询四川康定2号地块350MW光伏项目水土保持报告招标信息
+  - 查询近三年四川光伏项目水土保持方案编制、监测和验收服务采购项目
+  - 查询康定光伏项目水土保持采购意向、招标公告和中标结果，按项目归并并附原文链接
+examples_en:
+  - Find the soil and water conservation report tender for the 350MW PV project in Kangding, Sichuan.
+  - Track soil and water conservation planning, monitoring, and acceptance services for PV projects in Sichuan.
+  - Link procurement intentions, tender notices, and award results for Kangding PV environmental services.
